@@ -38,4 +38,4 @@ De acuerdo con su página oficial, NodeJs puede ser instalado y ejecutado en los
 * Void Linux
 * Windows
 
-> Las instrucciones de instalación se pueden encontrar [aquí](https://nodejs.org/en/download/package-manager/).
+> Las instrucciones de instalación se pueden encontrar aquí: https://nodejs.org/en/download/package-manager/.
